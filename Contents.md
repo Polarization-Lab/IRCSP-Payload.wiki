@@ -1,1 +1,0 @@
-* [Single Board Computer](https://github.com/Polarization-Lab/IRSCP-Payload/wiki/Single-Board-Computer)

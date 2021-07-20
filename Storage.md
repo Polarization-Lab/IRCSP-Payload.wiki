@@ -5,3 +5,5 @@ The total file size of one measurement is approximately 0.3320 Megabytes. The cu
 
 he table below represents an analysis performed to calculate the total amount of data storage capacity required for 32 hours of flight data produced from the Image Capture executable program/file. The table below does not factor the additional GPS NMEA data as it is appended to the HDF5 files during post-processing by the sponsor. The non-volatile storage medium shall be removed from the single board computer by the sponsor for further analysis.
 
+![](https://github.com/Polarization-Lab/IRSCP-Payload/blob/master/wiki_images/Screen%20Shot%202021-07-20%20at%204.20.20%20PM.png)
+

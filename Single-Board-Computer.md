@@ -2,5 +2,9 @@ The TS-7800V2 DWMI3 is a single board computer that is, at time of writing, in t
 The TS-7800V2 DWMI3 is designed to run a version of Linux-Debian that was specially produced by Technologic Systems to operate the various utilities embedded in the computer board. Most notably the TS version of Debian comes with a ts7800ctl module designed to operate the ADC, accelerometer, digital thermometer, and writing data to non-volatile memory. Furthermore the TS-7800 uses a preprogrammed FPGA to reduce the power and process consumption of utility usage.
 
 
-The TS-7800V2 DWMI3 is designed to run a version of Linux-Debian that was specially produced by Technologic Systems to operate the various utilities embedded in the computer board. Most notably the TS version of Debian comes with a ts7800ctl module designed to operate the ADC, accelerometer, digital thermometer, and writing data to non-volatile memory. Furthermore the TS-7800 uses a preprogrammed FPGA to reduce the power and process consumption of utility usage. 
+The TS-7800V2 DWMI3 is designed to run a version of Linux-Debian that was specially produced by Technologic Systems to operate the various utilities embedded in the computer board. Most notably the TS version of Debian comes with a ts7800ctl module designed to operate the ADC, accelerometer, digital thermometer, and writing data to non-volatile memory. Furthermore, the TS-7800 uses a preprogrammed FPGA to reduce the power and process consumption of utility usage. 
+
+
+
+
 

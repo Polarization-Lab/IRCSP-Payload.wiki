@@ -7,5 +7,6 @@
 * [Kernal Modifications](https://github.com/Polarization-Lab/IRSCP-Payload/wiki/Kernal-Modifications)
 
 [Telemetry](https://github.com/Polarization-Lab/IRSCP-Payload/wiki/Telemetry-System)
+* [Finite State Machine ](https://github.com/Polarization-Lab/IRSCP-Payload/wiki/Finite-State-Machine)
 
 [Image Capture](https://github.com/Polarization-Lab/IRSCP-Payload/wiki/Image-Capture)

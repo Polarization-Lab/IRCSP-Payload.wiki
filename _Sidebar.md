@@ -1,5 +1,6 @@
 [Introduction](https://github.com/Polarization-Lab/IRSCP-Payload/wiki)
 * [Subsystems](https://github.com/Polarization-Lab/IRSCP-Payload/wiki/Subsystem-Behavior)
+* [Storage](https://github.com/Polarization-Lab/IRSCP-Payload/wiki/Storage)
 
 [Single Board Computer](https://github.com/Polarization-Lab/IRSCP-Payload/wiki/Single-Board-Computer)
 * [Set Up](https://github.com/Polarization-Lab/IRSCP-Payload/wiki/SBC-Set-Up)

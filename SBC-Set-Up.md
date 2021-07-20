@@ -1,5 +1,23 @@
 ### Communicating with the TS-7800V2
-Communicating with the TS-7800V2 has been extensively documented by Technologic Systems. To communicate with the computer the EN CON (enable console) jumper must be connected. Then either connect to the DB9 port or the microUSB port ideally with either a USB to DB9 or USB to microUSB port both methods use RS232 at 115200 8n1. Almost all modern linux systems come preinstalled with a USB to RS232 driver that will typically cause the USB port to be /dev/ttyUSB0 (teletypewriter USB 0). Technologic Systems recommends three different packages to communicate with the computer, picocom, screen, or minicom, one of these packages should be installed using the apt install command. The communication system should be set up before powering on the board but can be set up after.
+Communicating with the TS-7800V2 has been extensively [documented by Technologic Systems](https://docs.embeddedarm.com/TS-7800-V2). To start communications:
+1. Connect the pins labelled "EN CON" (enable console) with a jumper. 
+2. Using either the microUSB port or the DB9 port (serial port), physically connect the TS-7800V2 to the computer.
+3. Connect the TS-7800V2 to your computer through the ethernet port.
+4. Open either PuTTY or Linux and connect to the device.  Your computer should not be able to recognize the TS-7800V2 yet.
+   * Both methods use RS232 at 115200 8n1 with no parity and no flow control.
+   * Almost all modern Linux systems come preinstalled with a USB to RS232 driver that will typically cause the USB port to be **/dev/ttyUSB0** (teletypewriter USB 0)
+   * For Linux users: Technologic Systems recommends three different packages to communicate with the computer, one of these packages should be installed using the apt install command - 
+      * picocom: `picocom -b 115200 /dev/ttyUSB0`
+      * screen: `screen /dev/ttyUSB0 115200`
+      * minicom: `minicom -s`
+5. Give the TS-7800V2 power through the **5 Volt** screw terminals adjacent to the DB9 port, connecting **positive to the terminal closest to the DB9 port**.
+   * **WARNING:** The TS-7800V2 has no reverse polarity protection, make sure to connect **positive to the terminal closest to the DB9 port**.
+
+See figure below:
+
+`add picture`
+
+If done correctly, the TS-7800V2 will automatically send device information to the user.
 
 ### Backup/Restoring Debian
 During the development or operation of the board, it may become necessary to change or reinstall the instance of debian. By default the computer boots from its eMMC, however, to restore debian on the eMMC the computer must be booted from external media typically SD, USB, or SATA. An SD card uses low power and is recommended to reduce the chance of a power-related issue. 

@@ -18,3 +18,4 @@
 [Data Management](https://github.com/Polarization-Lab/IRSCP-Payload/wiki/Data-Management)
 
 [Environmental Control System](https://github.com/Polarization-Lab/IRSCP-Payload/wiki/Environmental-Control-System)
+* [Environmental Control Functions](https://github.com/Polarization-Lab/IRSCP-Payload/wiki/Environmental-Control-System-Functions) 

@@ -2,7 +2,7 @@ The finite state machine is the algorithm that controls the IRCSP enclosure auto
 
 ## Book
 **state**
-> _Summary_
+> _Summary:_
 > Opens and establishes connection with the various interfaces.
 
 >_Input_
@@ -10,6 +10,19 @@ The finite state machine is the algorithm that controls the IRCSP enclosure auto
 
 >_Output_
 >* File descriptors, timestamp
+
+## Preflight
+**state**
+> _Summary:_
+> Sets the OS time to be inline with the GPS time
+> Monitors the altitude, acceleration, and elapsed time
+
+>_Input_
+> * Boot Finished 
+
+>_Output_
+> * OS time
+
 
 | Name|	Type|	Input|	Output|	Description  |
 | ------------- | ------------- |------------- |------------- |------------- |

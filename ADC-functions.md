@@ -2,7 +2,7 @@ The ADC component is a header file written in c++ that handles the i2c communica
 
 ## ADCProcess
 **header**
-> _Summary_
+> _Summary:_
 > Header file that has methods to communicate with ADC chip
 
 >_Input_
@@ -13,7 +13,7 @@ The ADC component is a header file written in c++ that handles the i2c communica
 
 ## ADC_init
 **function**
-> _Summary_
+> _Summary:_
 > Opens the /dev/i2c-0 file and initializes control of the ADC chip
 
 >_Input_
@@ -24,7 +24,7 @@ The ADC component is a header file written in c++ that handles the i2c communica
 
 ## ADC_read
 **function**
-> _Summary_
+> _Summary:_
 > Asks the ADC chip for values at the passed address
 
 >_Input_

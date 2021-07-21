@@ -33,4 +33,14 @@ The ADC component is a header file written in c++ that handles the i2c communica
 >_Output_
 >* Data array
 
+## ADC_write
+**function**
+> _Summary:_
+> Sends values to the ADC chip to be entered into the designated register
+
+>_Input_
+> * File descriptor, char ptr, data register, length of read
+
+>_Output_
+>* void
 

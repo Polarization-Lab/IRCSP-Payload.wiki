@@ -16,3 +16,5 @@
 [Image Capture](https://github.com/Polarization-Lab/IRSCP-Payload/wiki/Image-Capture)
 
 [Data Management](https://github.com/Polarization-Lab/IRSCP-Payload/wiki/Data-Management)
+
+[Environmental Control System](https://github.com/Polarization-Lab/IRSCP-Payload/wiki/Environmental-Control-System)

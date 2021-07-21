@@ -44,3 +44,14 @@ The ADC component is a header file written in c++ that handles the i2c communica
 >_Output_
 >* void
 
+## getADC
+**function**
+> _Summary:_
+> Gets the digital out when the ADC chip is in default mode
+
+>_Input_
+> * File descriptor
+
+>_Output_
+>* Acceleration
+

@@ -1,0 +1,1 @@
+This short c++ file organizes the functions for opening devices files associated with the FPGA. Due to the nature of FPGA this header function is relatively short. These files are controlled using fctl.h (file control). 

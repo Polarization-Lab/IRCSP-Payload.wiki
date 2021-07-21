@@ -24,6 +24,20 @@ The finite state machine is the algorithm that controls the IRCSP enclosure auto
 >_Output_
 > * OS time
 
+## Takeoff
+**state**
+> _Summary:_
+> Causes the Data Management System to start recording. Sends the TEC controller its initial parameters and turns the controller on.
+
+>_Input_
+> * Altitude rate of change > 100ft/min
+>* Acceleration flag raised
+>* Elapsed time > 4hr
+
+>_Output_
+>* Data management, PID parameters
+
+
 ## Cruising
 **state**
 > _Summary:_

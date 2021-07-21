@@ -24,6 +24,6 @@ The software block diagram below depicts the Image Capture executable program/fi
 >* N/A
 
 
-![](https://github.com/Polarization-Lab/IRSCP-Payload/blob/master/wiki_images/imagecapturepng.png)
+![](https://github.com/Polarization-Lab/IRSCP-Payload/blob/master/wiki_images/imagecaptureflowchart.png)
 
 ![](https://github.com/Polarization-Lab/IRSCP-Payload/blob/master/wiki_images/block.png)

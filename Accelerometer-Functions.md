@@ -44,5 +44,16 @@ The accelerometer component is a header file written in c++ that handles the i2c
 >_Output_
 >* void
 
+## accelerometer_reset
+**function**
+> _Summary_
+>Resets the accelerometer
+
+>_Input_
+>* File descriptor
+
+>_Output_
+>* void
+
 
 

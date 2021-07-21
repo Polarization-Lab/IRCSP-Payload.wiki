@@ -33,5 +33,16 @@ The accelerometer component is a header file written in c++ that handles the i2c
 >_Output_
 >* Data array
 
+## accelerometer_write
+**function**
+> _Summary_
+>Sends values to the accelerometer to be entered into the designated register
+
+>_Input_
+>* File descriptor, char ptr, data register, length of read
+
+>_Output_
+>* void
+
 
 

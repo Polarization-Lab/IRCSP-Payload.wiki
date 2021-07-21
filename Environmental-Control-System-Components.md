@@ -1,4 +1,4 @@
-
+!(https://github.com/Polarization-Lab/IRSCP-Payload/blob/master/wiki_images/ECScomponents.png)
 
 ## TECTTL
 > _Purpose_

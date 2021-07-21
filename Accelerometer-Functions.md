@@ -55,5 +55,83 @@ The accelerometer component is a header file written in c++ that handles the i2c
 >_Output_
 >* void
 
+## getAcceleration
+**function**
+> _Summary_
+>Gets the acceleration when the accelerometer is in default mode
+
+>_Input_
+>* File descriptor
+
+>_Output_
+>* acceleration
+
+## accelerometerSetNormalRead
+**function**
+> _Summary_
+>Sets the accelerometer to normal read mode
+
+>_Input_
+>* File descriptor
+
+>_Output_
+>* void
+
+## getFastAcceleration
+**function**
+> _Summary_
+>Gets the acceleration when the accelerometer is in fast read mode
+
+>_Input_
+>* File descriptor
+
+>_Output_
+>* acceleration
+
+## getFastAcceleration
+**function**
+> _Summary_
+>Gets the acceleration when the accelerometer is in fast read mode
+
+>_Input_
+>* File descriptor
+
+>_Output_
+>* acceleration
+
+## accelerometerSetFastRead
+**function**
+> _Summary_
+>Gets the acceleration when the accelerometer is in fast read mode
+
+>_Input_
+>* File descriptor
+
+>_Output_
+>* void
+
+## accelerometerCheckInterrupt
+**function**
+> _Summary_
+>Checks the accelerometer to see if the acceleration has exceeded a set value
+
+>_Input_
+>* File descriptor
+
+>_Output_
+>* boolean
+
+## accelerometerSetInterrupt
+**function**
+> _Summary_
+>Sets accelerometer to set a flag if an acceleration value is reached
+
+>_Input_
+>* File descriptor, acceleration
+
+>_Output_
+>* void
+
+
 
 

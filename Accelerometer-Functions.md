@@ -14,7 +14,7 @@ The accelerometer component is a header file written in c++ that handles the i2c
 ## accelerometer_init
 **function**
 > _Summary_
->Opens the /dev/i2c-0 file and initializes control of the accelerometer 
+>Opens the /dev/i2c-0 file and initializes control of the accelerometer
 
 >_Input_
 >* void
@@ -22,6 +22,16 @@ The accelerometer component is a header file written in c++ that handles the i2c
 >_Output_
 >* File descriptor
 
-			
-				Opens the /dev/i2c-0 file and initializes control of the accelerometer
+## accelerometer_read
+**function**
+> _Summary_
+>Asks the accelerometer for values at the passed address
+
+>_Input_
+>* File descriptor, char ptr, data address, length of read
+
+>_Output_
+>* Data array
+
+
 

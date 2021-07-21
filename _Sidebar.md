@@ -13,4 +13,4 @@
 * [UARTserial functions](https://github.com/Polarization-Lab/IRSCP-Payload/wiki/UARTserial-functions)
 * [Balloon Decoder](https://github.com/Polarization-Lab/IRSCP-Payload/wiki/Balloon-Decoder)
 
-[Image Capture](https://github.com/Polarization-Lab/IRSCP-Payload/wiki/Image-Capture)
+[Image Capture and Data Management](https://github.com/Polarization-Lab/IRSCP-Payload/wiki/Image-Capture)

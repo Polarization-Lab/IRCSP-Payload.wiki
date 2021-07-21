@@ -10,5 +10,6 @@
 * [Finite State Machine ](https://github.com/Polarization-Lab/IRSCP-Payload/wiki/Finite-State-Machine)
 * [ADC Functions](https://github.com/Polarization-Lab/IRSCP-Payload/wiki/ADC-functions)
 * [Accelerometer Functions](https://github.com/Polarization-Lab/IRSCP-Payload/wiki/Accelerometer-Functions)
+* [UARTserial functions](https://github.com/Polarization-Lab/IRSCP-Payload/wiki/Accelerometer-Functions)
 
 [Image Capture](https://github.com/Polarization-Lab/IRSCP-Payload/wiki/Image-Capture)

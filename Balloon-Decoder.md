@@ -1,0 +1,1 @@
+The Balloon Decoder decodes the NMEA messages the balloon outputs over RS232 and extracts the GPS data and creates a GPSdata struct that the FSM uses to change states. The file then writes the Data to GPS.txt for post-flight processing. 

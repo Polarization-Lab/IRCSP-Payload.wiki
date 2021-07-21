@@ -1,7 +1,7 @@
 The ADC component is a header file written in c++ that handles the i2c communication between the SBC and the SiLabs chip. The ADC imports the i2c-dev.h file developed by technologic systems for the sbc and implements helper methods for executing specific commands to and reading specific values from the accelerometer. 
 
 ## ADCProcess
-**header**
+**Header**
 > _Summary:_
 > Header file that has methods to communicate with ADC chip
 
@@ -12,7 +12,7 @@ The ADC component is a header file written in c++ that handles the i2c communica
 >* none
 
 ## ADC_init
-**function**
+**Function**
 > _Summary:_
 > Opens the /dev/i2c-0 file and initializes control of the ADC chip
 
@@ -23,7 +23,7 @@ The ADC component is a header file written in c++ that handles the i2c communica
 >* file descriptor
 
 ## ADC_read
-**function**
+**Function**
 > _Summary:_
 > Asks the ADC chip for values at the passed address
 
@@ -34,7 +34,7 @@ The ADC component is a header file written in c++ that handles the i2c communica
 >* Data array
 
 ## ADC_write
-**function**
+**Function**
 > _Summary:_
 > Sends values to the ADC chip to be entered into the designated register
 
@@ -45,7 +45,7 @@ The ADC component is a header file written in c++ that handles the i2c communica
 >* void
 
 ## getADC
-**function**
+**Function**
 > _Summary:_
 > Gets the digital out when the ADC chip is in default mode
 

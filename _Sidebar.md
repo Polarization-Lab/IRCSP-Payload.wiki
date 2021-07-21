@@ -11,5 +11,6 @@
 * [ADC Functions](https://github.com/Polarization-Lab/IRSCP-Payload/wiki/ADC-functions)
 * [Accelerometer Functions](https://github.com/Polarization-Lab/IRSCP-Payload/wiki/Accelerometer-Functions)
 * [UARTserial functions](https://github.com/Polarization-Lab/IRSCP-Payload/wiki/UARTserial-functions)
+* [Balloon Decoder](https://github.com/Polarization-Lab/IRSCP-Payload/wiki/Balloon-Decoder)
 
 [Image Capture](https://github.com/Polarization-Lab/IRSCP-Payload/wiki/Image-Capture)

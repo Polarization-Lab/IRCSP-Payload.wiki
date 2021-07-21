@@ -9,7 +9,8 @@ The finite state machine is the algorithm that controls the IRCSP enclosure auto
 > * Void
 
 >_Output_
->* File descriptors, timestamp
+>* File descriptors
+>* Timestamp
 
 ## Preflight
 **state**

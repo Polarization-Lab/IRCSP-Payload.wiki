@@ -62,6 +62,20 @@ The finite state machine is the algorithm that controls the IRCSP enclosure auto
 >* System Control Signals
 
 
+## SBC Temperature Warning
+**state**
+> _Summary:_
+> Logs Temperature warning with Data Management, Closes open files to minimize chance of corruption. 
+
+>_Input_
+> * SBC Temp< 40
+
+>_Output_
+>* Temp warning
+
+
+
+
 
 
 

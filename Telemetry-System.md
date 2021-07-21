@@ -2,3 +2,6 @@ The block diagram below depicts the Telemetry System source code files and descr
 
 ![](https://github.com/Polarization-Lab/IRSCP-Payload/blob/master/wiki_images/telemetry.png)
 
+The Telemetry System consists of the following components: 
+
+

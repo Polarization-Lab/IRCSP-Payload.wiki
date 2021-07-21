@@ -1,5 +1,16 @@
 The finite state machine is the algorithm that controls the IRCSP enclosure automata. Its purpose is to analyze the telemetry incoming to the IRCSP and execute commands based on the results. The Finite State Machine progresses through several states, after the SBC is booted the FSM is started and runs initialization operations. Once the Boot sequence has finished executing the FSM enters the preflight state, in which the EU monitors the GPS stream, the Accelerometer, and the Time elapsed since boot. The EU then synchronizes its time with the GPS Time. Once the rate of ascent, derived from the GPS stream, is greater than 100ft/min or if the accelerometer has detected an acceleration of greater than 1.25g or if the elapsed time since boot is greater than 4hr then the FSM enters the Takeoff state. In the takeoff state the EU enables the Data Management System and the Environmental Management System which in turn activates the IRCSP and the TEC controller. Once the Balloon reaches cruising altitude the EU should have reached a steady state for the next several hours and only need to monitor the Accelerometer, and IRCSP temperature. Once the Balloon enters free fall, the EU will close all open files and shut off. The EU also monitors the IRCSP to ensure that it does not fall below -40C, if it does the EU will rapidly heat the IRCSP. 
 
+## Book
+**state**
+> _Summary_
+> Opens and establishes connection with the various interfaces.
+
+>_Input_
+> * Void
+
+>_Output_
+>* File descriptors, timestamp
+
 | Name|	Type|	Input|	Output|	Description  |
 | ------------- | ------------- |------------- |------------- |------------- |
 Boot|	State|	void	|File descriptors, timestamp|	Opens and establishes connection with the various interfaces|

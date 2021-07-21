@@ -52,14 +52,16 @@ The finite state machine is the algorithm that controls the IRCSP enclosure auto
 ## Falling
 **state**
 > _Summary:_
-> Causes the Data Management System to start recording. Sends the TEC controller its initial parameters and turns the controller on.
+> Close all, shut down SBC
 
 >_Input_
 > * Free fall acceleration flag
 >* Elapsed time > 36hr
 
 >_Output_
->* Data management, PID parameters
+>* System Control Signals
+
+
 
 
 

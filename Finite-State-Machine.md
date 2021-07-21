@@ -72,20 +72,3 @@ The finite state machine is the algorithm that controls the IRCSP enclosure auto
 
 >_Output_
 >* Temp warning
-
-
-
-
-
-
-
-
-| Name|	Type|	Input|	Output|	Description  |
-| ------------- | ------------- |------------- |------------- |------------- |
-Boot|	State|	void	|File descriptors, timestamp|	Opens and establishes connection with the various interfaces|
-Preflight|	State	|Boot finished	|OS time|	Sets the OS time to be inline with the GPS time, then monitors the altitude, acceleration, and elapsed time|
-Takeoff	|State	|Altitude rate of change > 100ft/min , acceleration flag raised ,elapsed time > 4hr|	Data management, PID parameters|	Causes the Data Management System to start recording. Sends the TEC controller its initial parameters and turns the controller on.
-Cruising|	State|	Altitude rate of change < 100ft/min|		|Monitors telemetry for emergency handling|
-Falling|	State|	Free fall acceleration flag , elapsed time > 36hr|	void|	Close all, shut down SBC|
-IRCSP Temp Warning|	State	|IRCSP Temp <40	|PID parameters|	Sets the TEC controller to rapidly heat the IRCSP|
-SBC Temp Warning|	State|	SBC Temp< 38	|Temp warning|	Logs Temperature warning with Data Management, Closes open files to minimize chance of corruption. 

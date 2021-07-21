@@ -13,3 +13,64 @@ The TECTTL C++ class handles communicating with the TEC controller using TTL. Th
 >_Output_
 >* TTL to the TEC controller
 
+## SendParam
+**Function**
+> _Summary_
+>Formats TEC parameters into a string to send to the controller
+
+>_Input_
+>* void
+
+>_Output_
+>* String TTL to TEC controller
+
+## SingleByteCommand
+**Function**
+> _Summary_
+>Sends single byte command
+
+>_Input_
+>* void
+
+>_Output_
+>* char
+
+
+## getPrintOut
+**Function**
+> _Summary_
+>Receives and Stores TEC controller readout
+
+>_Input_
+>* String pointer
+
+>_Output_
+>* String
+
+## setParams
+**Function**
+> _Summary_
+>Sets all tec params at once
+
+>_Input_
+>* TEC parameters
+
+>_Output_
+>* void
+
+## initTTLDIO
+**Function**
+> _Summary_
+>Opens the /dev/ttts6 file for TTL communication 
+
+>_Input_
+>* void
+
+>_Output_
+>* File descriptor
+
+
+
+
+
+

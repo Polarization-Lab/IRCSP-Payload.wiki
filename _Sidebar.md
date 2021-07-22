@@ -3,6 +3,7 @@
 * [Storage](https://github.com/Polarization-Lab/IRSCP-Payload/wiki/Storage)
 
 [Single Board Computer](https://github.com/Polarization-Lab/IRSCP-Payload/wiki/Single-Board-Computer)
+* [Communicating with the TS-7800V2](https://github.com/Polarization-Lab/IRSCP-Payload/wiki/Communicating-with-the-TS-7800V2)
 * [Set Up](https://github.com/Polarization-Lab/IRSCP-Payload/wiki/SBC-Set-Up)
 * [Kernal Modifications](https://github.com/Polarization-Lab/IRSCP-Payload/wiki/Kernal-Modifications)
 

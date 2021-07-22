@@ -7,6 +7,7 @@
 * [Backup/Restoring Debian](https://github.com/Polarization-Lab/IRSCP-Payload/wiki/Backup-Restoring-Debian)
 * [Set Up](https://github.com/Polarization-Lab/IRSCP-Payload/wiki/SBC-Set-Up)
 * [Kernal Modifications](https://github.com/Polarization-Lab/IRSCP-Payload/wiki/Kernal-Modifications)
+* [Retrieving the Image Capture Data](https://github.com/Polarization-Lab/IRSCP-Payload/wiki/Retrieving-the-Image-Capture-Data)
 
 [Telemetry](https://github.com/Polarization-Lab/IRSCP-Payload/wiki/Telemetry-System)
 * [Finite State Machine ](https://github.com/Polarization-Lab/IRSCP-Payload/wiki/Finite-State-Machine)

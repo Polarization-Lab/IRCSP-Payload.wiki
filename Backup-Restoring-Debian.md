@@ -1,6 +1,6 @@
 During the development or operation of the board, it may become necessary to change or reinstall the instance of debian. By default the computer boots from its eMMC, however, to restore debian on the eMMC the computer must be booted from external media typically SD, USB, or SATA. An SD card uses low power and is recommended to reduce the chance of a power-related issue.
 
-Preparing the backup media
+## Preparing the backup media
 
 Requirements:
 
@@ -44,7 +44,7 @@ sudo umount mount
 
 If you are using a virtual machine be sure it is using the appropriate USB driver for your usb as an incorrect driver can cause the tar to fail.
 
-Restoring eMMC
+## Restoring eMMC
 
 To restore the eMMC simply insert the external storage media and connect the USB boot jumper or SD boot jumper as appropriate. Since we didn’t install a /tsInit.ub on the drive the computer will boot to its u-boot helper.
 

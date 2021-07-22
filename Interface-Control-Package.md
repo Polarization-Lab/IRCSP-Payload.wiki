@@ -20,7 +20,7 @@ Step+, Dir+, En+ will be connected to the to either the PC-104 array or the DIO 
 Many drivers state that they use 5V logic, while the board outputs 3.3V logic however Transistor-Transistor logic designates a voltage difference of >2V as a 1 and <.8V as a 0. Consequently using Sourcing outputs to control the driver should work in both cases. 
 Depending on the drive either Female to Male or Female to Female will be required
 
-Power Interfaces:
+### Power Interfaces:
 There is no standardized power cord the csbf center requires or recommends
 We recommend a keyed locking power cord, to prevent loss of power and reverse-polarity
 The power cord will be split to each different power conditioners 
@@ -28,7 +28,7 @@ One line to a 5V DC-DC converter that powers the SBC
 One line to a 12V DC-DC converter that powers the Motor/Motor Driver and the TEC
 One line to a 24V DC-DC converter that powers the Calibration target
 
-Interface Verification - Safe to Mate
+### Interface Verification - Safe to Mate
 
 Both the RS232 on the COM2 header and the TTL on the DIO header can be tested independently by connecting the Tx pin to the Rx pin and then sending messages to itself.
 To test the Power requirements without the DC-DC converter an adjustable DC power supply can be used to input the rated power for each component.

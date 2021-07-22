@@ -9,4 +9,4 @@ COM2 will be tested by connecting COM2 PIN3 Tx using a resistor, to COM2 PIN2 Rx
 
 
 ### Comprehensive diagram:
-([nclosure Schematic RevB.pdf](https://drive.google.com/file/d/1r44LqXHszI-xITWZe2i2VIIgIYAmvThm/view)
+[Enclosure Schematic RevB.pdf](https://drive.google.com/file/d/1r44LqXHszI-xITWZe2i2VIIgIYAmvThm/view)

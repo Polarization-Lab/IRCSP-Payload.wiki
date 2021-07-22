@@ -6,10 +6,10 @@ The accelerometer component is a header file written in c++ that handles the i2c
 >Header file that has methods to communicate with accelerometer 
 
 >_Input_
->* none
+>* N/A
 
 >_Output_
->* none
+>* N/A
 
 ## accelerometer_init
 **Function**
@@ -17,7 +17,7 @@ The accelerometer component is a header file written in c++ that handles the i2c
 >Opens the /dev/i2c-0 file and initializes control of the accelerometer
 
 >_Input_
->* void
+>* Void
 
 >_Output_
 >* File descriptor
@@ -42,7 +42,7 @@ The accelerometer component is a header file written in c++ that handles the i2c
 >* File descriptor, char ptr, data register, length of read
 
 >_Output_
->* void
+>* Void
 
 ## accelerometer_reset
 **Function**
@@ -53,7 +53,7 @@ The accelerometer component is a header file written in c++ that handles the i2c
 >* File descriptor
 
 >_Output_
->* void
+>* Void
 
 ## getAcceleration
 **Function**
@@ -64,7 +64,7 @@ The accelerometer component is a header file written in c++ that handles the i2c
 >* File descriptor
 
 >_Output_
->* acceleration
+>* Acceleration
 
 ## accelerometerSetNormalRead
 **Function**
@@ -75,7 +75,7 @@ The accelerometer component is a header file written in c++ that handles the i2c
 >* File descriptor
 
 >_Output_
->* void
+>* Void
 
 ## getFastAcceleration
 **Function**
@@ -86,7 +86,7 @@ The accelerometer component is a header file written in c++ that handles the i2c
 >* File descriptor
 
 >_Output_
->* acceleration
+>* Acceleration
 
 ## getFastAcceleration
 **Function**
@@ -97,7 +97,7 @@ The accelerometer component is a header file written in c++ that handles the i2c
 >* File descriptor
 
 >_Output_
->* acceleration
+>* Acceleration
 
 ## accelerometerSetFastRead
 **Function**
@@ -108,7 +108,7 @@ The accelerometer component is a header file written in c++ that handles the i2c
 >* File descriptor
 
 >_Output_
->* void
+>* Void
 
 ## accelerometerCheckInterrupt
 **Function**
@@ -119,7 +119,7 @@ The accelerometer component is a header file written in c++ that handles the i2c
 >* File descriptor
 
 >_Output_
->* boolean
+>* Boolean
 
 ## accelerometerSetInterrupt
 **Function**
@@ -130,7 +130,7 @@ The accelerometer component is a header file written in c++ that handles the i2c
 >* File descriptor, acceleration
 
 >_Output_
->* void
+>* Void
 
 
 

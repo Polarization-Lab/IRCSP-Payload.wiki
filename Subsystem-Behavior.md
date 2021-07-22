@@ -21,3 +21,20 @@ The next step will be to create variables for the Focal Plane Array (FPA) temper
 Once the string variable has been created, the executable program will proceed to open & read the file lines from the GPS NMEA text file which was created from the Telemetry subsystem. In the event that the Telemetry subsystem fails to create the GPS NMEA text file we will request a copy of the text file from our partners at NASA. The executable program will proceed to search for file lines in the text file that startwith $GPGGA & $GPRMC as those are the GPS NMEA messages that contain the data of high interest.
 
 The executable program creates two lists (Python data structure) to store all of the $GPGGA & $GPRMC file lines into their own lists. The purpose of creating two lists for each message type is to separate them from each other but the added benefit of instantiating a list gives us the ability to iterate through each text file line within the list. The next step would be to create variables for the GPS NMEA message data as the list converts our file lines into comma separated values when added to the lists. The variables for each data point in the GPS NMEA message will be created with the use of range indexing the elements.
+
+The variables created are the following:
+● $GPGGA_Time - (Coordinated Universal Time Format)
+● $GPGGA_Latitude - (ex. 4124.8963, N)
+$GPGGA_Longitude - (ex. 08151.6838, W)
+● $GPGGA_Altitude - (Above Sea-Level in Meters)
+● $GPRMC_Date - (ex. 01/01/21)
+● $GPRMC_Time - (Coordinated Universal Time Format)
+● $GPRMC_Latitude - (ex. 4124.8963, N)
+● $GPRMC_Longitude - (ex. 08151.6838, W)
+● $GPRMC_Altitude - (Above Sea-Level in Meters)
+
+The most important part moving forward is to compare and match the SBC operating system time (ex. os_time) from the original HDF5 file against the $GPGGA & $GPRMC Coordinated Universal Time (UTC) variables (ex. $GPGGA_Time & $GPRMC_Time) created in the previous step. If there is an identical timestamp match between the variables. The executable program will then append all of the above variables into the currently opened HDF5 file as a dataset. In the instance of error handling such that there is no exact timestamp match or is unable to append the data for any reason. The executable program shall produce a dump file containing the file names that were unsuccessful with appendment of GPS NMEA data. It will either require the executable program to be further modified or the HDF5 files in question to be reviewed manually to identify the issue.
+
+Finally, if the executable program behaves as intended the program will proceed to close the initial opened HDF5 file and repeat this process with next/remaining files in the directory/folder location where all of the other HDF5 files are saved from the flight mission
+
+## Environmental Regulation Behavior 

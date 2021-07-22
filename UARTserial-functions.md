@@ -6,10 +6,10 @@ This short c++ file organizes the functions for opening devices files associated
 >Header file that has helper methods to open and manage /dev/tttsn files
 
 >_Input_
->* none
+>* N/A
 
 >_Output_
->* none
+>* N/A
 
 ## initTTLDIO
 **Function**

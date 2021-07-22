@@ -13,3 +13,5 @@ Navigate to
 and enter
 
 ```source ircsp/bin/activate```
+
+This enviroment uses Python 3.7.9 and contains all modules needed to control the IRCSP

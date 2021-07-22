@@ -8,36 +8,3 @@ The SBC has two devices critical to the IRCSP project that use i2c communication
 The SBC provides several ways of modifying the external interfaces, Individual pins can be altered in one of two ways. The pins can be modified and read by directly accessing the memory and data registers associated with the pin, or by using system calls refer to the SBC documentation for the specifics associated with the individual pin. Furthermore be sure to double check the code for typos and that all system calls have been properly sanitized to prevent erroneous executions, in theory user permissions should prevent any instability due to typos. Modifying and reading memory registers can be easily accomplished in any C language based and is recommended for high volumes or algorithms which need to regularly access registers, for other languages system calls may be easier. Note the GPIO will be blocked by the TS-13W.
 
 The SBC utilizes its FPGA to handle several common functions, the benefit of the FPGA is that it reduces the energy and processing costs by offloading the function onto a designated preconfigured circuit. Specifically UART processes such as TTL and RS232 are offloaded onto the FPGA, the recommended way of interacting with the desired UART is by opening the associated /dev/tttsn file, once open the associated pins become exclusive the driver file and should not be modified by an external program. Furthermore reading and writing should be handled using the read and write methods for files. 
-
-### Retrieving the Image Capture Data
-The image_capture.py program will create and store the HDF5 files in the current working directory (the location where the file exists). The HDF5 files should be stored with a CaptureN.hdf5 naming convention on the SD Card located at the following path location (/mnt/sdcard/imagecapture) on the Single Board Computer. In the event, the sponsor is unable to use the SD Card on their computer to retrieve/copy the files onto the lab PC. The sponsor can use an external USB storage media device to copy the files over by performing the following commands in the terminal.
-
-1. Connect USB Storage Media to Single Board Computer
-
-2. Locate your storage media (USB or SD Card) using Terminal Command:
-
-    a. ` sudo fdisk -1 `
-    
-    b. The storage media should have the name of /dev/sd#1 where # is an instance specific letter. (ex. /dev/sdb1 OR /dev/sda1)
-
-3. Mount Storage Media to Mount Point
-
-    a. ` sudo mount /dev/sd#1 mount `
-
-    b. *note that the last mount on above command can be any location you choose.
-
-4. Change Driectory Location where HDF6 files are located:
-
-    a. ` cd /mnt/sdcard/imagecapture `
-
-5. Check & Verify All Capture HDF5 Files Exist & Copy Them Over
-
-` ls`
-
-` cp Capture*~/mount `
-
-*The above command copies all of the files named Capture with the asterisk to the location where you mounted the USB storage media ~/mount
-
-6. Lastly unmount the storage media safely before removal:
-
-` sudo umount mount `

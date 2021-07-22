@@ -62,4 +62,4 @@ After Successful Boot via Storage Media: First clear & Prepare the eMMC for tar 
 
 mkfs.ext4 /dev/mmcblk0p1 mount /dev/mmcblk0p1 mount (umount /dev/mmcblk0p1 mount /dev/mmcblk0p1 mount) //this may reduce the chance of failure when using tar cd mount tar -xJf ../ts7800v2-deb_stretch-latest.tar.xz -C . --numeric-owner cd umount /dev/mmcblk0p1 //this must be done to save the changes to the eMMC sync
 
-*a successful tar will return no errors and return to console.
+A successful tar will return no errors and return to console.

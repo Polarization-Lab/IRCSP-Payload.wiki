@@ -19,5 +19,10 @@ The Consolidated Instrument Package (CIP) of the balloon gondola outputs GPS dat
 ### Environmental Regulation
 The temperature of the IRCSP is managed by a thermoelectric cooler (TEC). The thermoelectric controller is powered and managed by a PID controller which attenuates its PWM based on the temperature of the controller's resistance thermistor. The purpose of the TEC is to move the cost of calculating the appropriate PWM from the SBC to the TEC controller. The TEC controller in turn is controlled by the SBC using TTL. 
 
-### Stepper Motor
-The design for implementing the stepper motor is that the stepper motor will be controlled and powered by a stepper motor driver. The stepper motor driver handles the PWM and the PWM phase offsets necessary to step the motor. The behavior of the motor and motor driver in turn is controlled by the SBC. 
+## Software Overview 
+There are 4 major subdirectories in the IRCSP repository. Two are c++ compilable libraries that dictate the IRCSP flight program and 2 directories that contain python scripts.
+
+1. **IRCSP-Payload** - this contains the flight verified control software for the IRCSP
+2. **SeniorDesignApp** - legacy code from the 2020 senior capstone team
+3. **ImageCapture** - python scripts and modules for control of the FLIR bosons
+4. **DataManagement** - post processing scripts 

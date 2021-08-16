@@ -1,5 +1,4 @@
-[IRCSP-Payload](https://github.com/Polarization-Lab/IRSCP-Payload/wiki/IRCSP-Payload)
-* [Introduction](https://github.com/Polarization-Lab/IRSCP-Payload/wiki)
+[Introduction](https://github.com/Polarization-Lab/IRSCP-Payload/wiki)
 * [Subsystem Behaviors](https://github.com/Polarization-Lab/IRSCP-Payload/wiki/Subsystem-Behavior)
 * [Storage](https://github.com/Polarization-Lab/IRSCP-Payload/wiki/Storage)
 * [Interface Control Package](https://github.com/Polarization-Lab/IRSCP-Payload/wiki/Interface-Control-Package)

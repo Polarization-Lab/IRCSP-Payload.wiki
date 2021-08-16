@@ -15,7 +15,7 @@
 * Header Functions
 * Main Function
 * Compilation Instructions
-* Cron Tasks 
+* [Cron Tasks](https://github.com/Polarization-Lab/IRSCP-Payload/wiki/Configuring-Cron-Tasks)
 
 [Image Capture](https://github.com/Polarization-Lab/IRSCP-Payload/wiki/Image-Capture)
 

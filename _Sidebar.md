@@ -13,6 +13,7 @@
 IRCSP-Payload
 * Overview
 * IRCSP Class
+* Header Functions
 * Main Function
 * Compilation Instructions
 * Configuring Cron Tasks 

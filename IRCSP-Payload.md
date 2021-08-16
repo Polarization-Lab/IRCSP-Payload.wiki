@@ -1,0 +1,1 @@
+This subdirectory contains the compilable c++ files needed to build the IRCSP-MAIN executable. 

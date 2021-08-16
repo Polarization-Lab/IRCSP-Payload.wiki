@@ -10,17 +10,19 @@
 * [Kernal Modifications](https://github.com/Polarization-Lab/IRSCP-Payload/wiki/Kernal-Modifications)
 * [Retrieving the Image Capture Data](https://github.com/Polarization-Lab/IRSCP-Payload/wiki/Retrieving-the-Image-Capture-Data)
 
-[Telemetry](https://github.com/Polarization-Lab/IRSCP-Payload/wiki/Telemetry-System)
-* [Finite State Machine ](https://github.com/Polarization-Lab/IRSCP-Payload/wiki/Finite-State-Machine)
-* [ADC Functions](https://github.com/Polarization-Lab/IRSCP-Payload/wiki/ADC-functions)
-* [Accelerometer Functions](https://github.com/Polarization-Lab/IRSCP-Payload/wiki/Accelerometer-Functions)
-* [UARTserial functions](https://github.com/Polarization-Lab/IRSCP-Payload/wiki/UARTserial-functions)
-* [Balloon Decoder](https://github.com/Polarization-Lab/IRSCP-Payload/wiki/Balloon-Decoder)
+IRCSP-Payload
+* Overview
+* IRCSP Class
+* Main Function
+* Compilation Instructions
 
 [Image Capture](https://github.com/Polarization-Lab/IRSCP-Payload/wiki/Image-Capture)
 
 [Data Management](https://github.com/Polarization-Lab/IRSCP-Payload/wiki/Data-Management)
 
-[Environmental Control System](https://github.com/Polarization-Lab/IRSCP-Payload/wiki/Environmental-Control-System)
-* [Environmental Control System Components](https://github.com/Polarization-Lab/IRSCP-Payload/wiki/Environmental-Control-System-Components)
-* [Environmental Control Functions](https://github.com/Polarization-Lab/IRSCP-Payload/wiki/Environmental-Control-System-Functions) 
+[SeniorDesignApp](https://github.com/Polarization-Lab/IRSCP-Payload/wiki/Telemetry-System)
+* [Finite State Machine ](https://github.com/Polarization-Lab/IRSCP-Payload/wiki/Finite-State-Machine)
+* [ADC Functions](https://github.com/Polarization-Lab/IRSCP-Payload/wiki/ADC-functions)
+* [Accelerometer Functions](https://github.com/Polarization-Lab/IRSCP-Payload/wiki/Accelerometer-Functions)
+* [UARTserial functions](https://github.com/Polarization-Lab/IRSCP-Payload/wiki/UARTserial-functions)
+* [Balloon Decoder](https://github.com/Polarization-Lab/IRSCP-Payload/wiki/Balloon-Decoder)

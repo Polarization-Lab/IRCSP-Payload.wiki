@@ -15,6 +15,7 @@ IRCSP-Payload
 * IRCSP Class
 * Main Function
 * Compilation Instructions
+* Configuring Cron Tasks 
 
 [Image Capture](https://github.com/Polarization-Lab/IRSCP-Payload/wiki/Image-Capture)
 

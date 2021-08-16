@@ -11,7 +11,6 @@
 * [Retrieving the Image Capture Data](https://github.com/Polarization-Lab/IRSCP-Payload/wiki/Retrieving-the-Image-Capture-Data)
 
 [IRCSP-Payload](https://github.com/Polarization-Lab/IRSCP-Payload/wiki/IRCSP-Payload)
-* Overview
 * IRCSP Class
 * Header Functions
 * Main Function

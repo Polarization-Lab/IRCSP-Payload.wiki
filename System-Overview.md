@@ -7,8 +7,15 @@ This system has been adapted from the 2021 balloon flight and this repository co
 
 The IRCSP is designed to be commanded and controlled over two USB ports in master-slave mode. The IRCSP takes thermal images and outputs the luminosity read by the FLIR Boson camera and the temperature of the FLIR Boson camera. The output bitstream by the IRCSP is then reduced to a lower resolution and then the image & temperature data is stored into an HDF5 file along with metadata. This control is executed by calling the `image_capture.py` script. 
 
+### 2. FLIR Boson 640  (_USB x1_)
+`/dev/ttyACM2` - _camera3_
+
+A third non-polarimetric boson camera was added to have record of the brightness temperatures of the targets. This will reduce uncertainty in the type of cloud cover the IRCSP is observing. This control is executed by calling the `image_capture.py` script, which was updated from 2021 flight to include the third camera capture.
+
 ### 2.  BME_280  (_USB x3_)
-`/dev/ttyACM2` - _Arduino/BME_280_
+`/dev/ttyACM3` - _Arduino/BME_280_
+`/dev/ttyACM4` - _Arduino/BME_280_
+`/dev/ttyACM5` - _Arduino/BME_280_
 
 The SBC serial interfaces with an Arduino running three [Adafruit BME280](https://www.adafruit.com/product/2652) Temperature Humidity Pressure Sensors. The sensors will be placed in ambient, in the IRCSP enclosure, and in the computer enclosure. The sensor outputs pressure (hPa), relative humidity (%), and temperature (C). The three sensors will be connected in series and operating on a master-slave mode, with he master sensor connected to the Arduino.  
 

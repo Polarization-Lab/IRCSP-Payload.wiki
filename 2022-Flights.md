@@ -1,1 +1,1 @@
-blah 
+Updates to the software and hardware for the 2022 IRCSP flights will be recorded here.

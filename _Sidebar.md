@@ -33,3 +33,4 @@
 * [Balloon Decoder](https://github.com/Polarization-Lab/IRSCP-Payload/wiki/Balloon-Decoder)
 
 [2022 Flights](https://github.com/Polarization-Lab/IRCSP-Payload/wiki/2022-Flights)
+*[High Altitude Balloon](https://github.com/Polarization-Lab/IRCSP-Payload/wiki/High-Altitude-Balloon)

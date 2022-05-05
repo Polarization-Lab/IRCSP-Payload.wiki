@@ -1,7 +1,4 @@
-This system has been adapted from the 2021 balloon flight and this repository contains the code required for payload operation. 
-
-## System Overview
-The system runs all of the software/code on a Single Board Computer (Ts7800v2-DWMI3) with Linux/Debian9-Stretch in a controlled & regulated environment. The SBC controls and saves data returned from 4 major sources
+This system has been adapted from the 2021 balloon flight and this repository contains the code required for payload operation. The system runs all of the software/code on a Single Board Computer (Ts7800v2-DWMI3) with Linux/Debian9-Stretch in a controlled & regulated environment. The SBC controls and saves data returned from 4 major sources
 
 ### 1.  IRCSP  (_USB x2_)
 `/dev/ttyACM0` - _camera1_

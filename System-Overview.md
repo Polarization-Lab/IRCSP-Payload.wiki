@@ -10,7 +10,7 @@ The IRCSP is designed to be commanded and controlled over two USB ports in maste
 ### 2. FLIR Boson 640  (_USB x1_)
 `/dev/ttyACM2` - _camera3_
 
-A third non-polarimetric boson camera was added to have record of the brightness temperatures of the targets. This will reduce uncertainty in the type of cloud cover the IRCSP is observing. This control is executed by calling the `image_capture.py` script, which was updated from 2021 flight to include the third camera capture.
+A third non-polarimetric boson camera was added to have record of the brightness temperatures of the targets. This will reduce uncertainty in the type of cloud cover the IRCSP is observing. This control is executed by calling the `image_capture.py` script, which was updated from 2021 flight to include the third camera.
 
 ### 2.  BME_280  (_USB x3_)
 `/dev/ttyACM3` - _Arduino/BME_280_

@@ -34,3 +34,4 @@
 
 [2022 Flights](https://github.com/Polarization-Lab/IRCSP-Payload/wiki/2022-Flights)
 * [High Altitude Balloon](https://github.com/Polarization-Lab/IRCSP-Payload/wiki/High-Altitude-Balloon)
+      *[System Overview](https://github.com/Polarization-Lab/IRCSP-Payload/wiki/System-Overview)

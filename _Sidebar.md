@@ -31,3 +31,5 @@
 * [Accelerometer Functions](https://github.com/Polarization-Lab/IRSCP-Payload/wiki/Accelerometer-Functions)
 * [UARTserial functions](https://github.com/Polarization-Lab/IRSCP-Payload/wiki/UARTserial-functions)
 * [Balloon Decoder](https://github.com/Polarization-Lab/IRSCP-Payload/wiki/Balloon-Decoder)
+
+[2022 Flights](https://github.com/Polarization-Lab/IRCSP-Payload/wiki/2022-Flights)

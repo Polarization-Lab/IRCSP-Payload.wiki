@@ -1,1 +1,7 @@
-Updates to the software and hardware for the 2022 IRCSP flights will be recorded here.
+Two IRCSP flights are planned to occur in 2022: 
+
+1. [High Altitude Balloon](https://github.com/Polarization-Lab/IRCSP-Payload/wiki/High-Altitude-Balloon)
+
+This will be similar to the 2021 flight, but with updates to the hardware and software. Changes in the flight packages are to be recorded in this wiki page.
+
+2. [P3 Orion Aircraft](https://github.com/Polarization-Lab/IRCSP-Payload/wiki/High-Altitude-Balloon)

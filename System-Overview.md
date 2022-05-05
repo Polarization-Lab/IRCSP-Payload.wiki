@@ -17,7 +17,7 @@ A third non-polarimetric boson camera was added to have record of the brightness
 `/dev/ttyACM4` - _Arduino/BME_280_
 `/dev/ttyACM5` - _Arduino/BME_280_
 
-The SBC serial interfaces with an Arduino running three [Adafruit BME280](https://www.adafruit.com/product/2652) Temperature Humidity Pressure Sensors. The sensors will be placed in ambient, in the IRCSP enclosure, and in the computer enclosure. The sensor outputs pressure (hPa), relative humidity (%), and temperature (C). The three sensors will be connected in series and operating on a master-slave mode, with he master sensor connected to the Arduino.  
+The SBC serial interfaces with an Arduino running three [Adafruit BME280](https://www.adafruit.com/product/2652) Temperature Humidity Pressure Sensors. The sensors will be placed in ambient, in the IRCSP enclosure, and in the computer enclosure. The sensor outputs pressure (hPa), relative humidity (%), and temperature (C). The three sensors will be connected in series and operating on a master-slave mode, with the master sensor connected to the Arduino.  
 
 ### 4.  ADC Thermistor  (_i2c_)
 `/dev/i2c-0` - _ADC channel 0_

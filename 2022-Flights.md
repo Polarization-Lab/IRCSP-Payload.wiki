@@ -6,3 +6,14 @@ This will be similar to the 2021 flight, but with updates to the hardware and so
 
 2. [P3 Orion Aircraft](https://github.com/Polarization-Lab/IRCSP-Payload/wiki/P3-Orion-Aircraft)
 
+
+The 2022 IRCSP flight team is:
+
+**PhD Student** <br />
+Jaclyn John
+
+**Primary Investigator (PI)** <br />
+Meredith Kupinski
+
+**Lead Engineer** <br />
+Jeremy Parkinson

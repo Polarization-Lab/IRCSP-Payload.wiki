@@ -6,7 +6,7 @@ Jaclyn John
 **Primary Investigator (PI)** <br />
 Meredith Kupinski
 
-**Lead Hardware Engineer** <br />
+**Lead Engineer** <br />
 Jeremy Parkinson
 
 1. [High Altitude Balloon](https://github.com/Polarization-Lab/IRCSP-Payload/wiki/High-Altitude-Balloon)

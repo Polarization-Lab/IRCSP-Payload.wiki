@@ -1,4 +1,4 @@
-# 2022 IRCSP flight team
+IRCSP flight team
 
 **PhD Student** <br />
 Jaclyn John
@@ -8,6 +8,8 @@ Meredith Kupinski
 
 **Lead Engineer** <br />
 Jeremy Parkinson
+
+Two planned flight modes: 
 
 1. [High Altitude Balloon](https://github.com/Polarization-Lab/IRCSP-Payload/wiki/High-Altitude-Balloon)
 

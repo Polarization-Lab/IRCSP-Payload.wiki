@@ -1,4 +1,9 @@
-IRCSP flight team
+1. [High Altitude Balloon](https://github.com/Polarization-Lab/IRCSP-Payload/wiki/High-Altitude-Balloon)
+
+Similar to the 2021 flight, but with updates to the hardware and software. Changes in the flight packages are to be recorded in this wiki page.
+
+2. [P3 Orion Aircraft](https://github.com/Polarization-Lab/IRCSP-Payload/wiki/P3-Orion-Aircraft)
+
 
 **PhD Student** <br />
 Jaclyn John
@@ -10,10 +15,3 @@ Meredith Kupinski
 Jeremy Parkinson
 
 Two planned flight modes: 
-
-1. [High Altitude Balloon](https://github.com/Polarization-Lab/IRCSP-Payload/wiki/High-Altitude-Balloon)
-
-Similar to the 2021 flight, but with updates to the hardware and software. Changes in the flight packages are to be recorded in this wiki page.
-
-2. [P3 Orion Aircraft](https://github.com/Polarization-Lab/IRCSP-Payload/wiki/P3-Orion-Aircraft)
-

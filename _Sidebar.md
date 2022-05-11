@@ -21,6 +21,10 @@
 [Data Management](https://github.com/Polarization-Lab/IRSCP-Payload/wiki/Data-Management)
 * [SQL](https://github.com/Polarization-Lab/IRCSP-Payload/wiki/SQL-Database)
 
+[2022 Flights](https://github.com/Polarization-Lab/IRCSP-Payload/wiki/2022-Flights)
+* [High Altitude Balloon](https://github.com/Polarization-Lab/IRCSP-Payload/wiki/High-Altitude-Balloon)
+* [System Overview](https://github.com/Polarization-Lab/IRCSP-Payload/wiki/System-Overview)
+
 [SeniorDesignApp](https://github.com/Polarization-Lab/IRSCP-Payload/wiki/Telemetry-System)
 * [Finite State Machine ](https://github.com/Polarization-Lab/IRSCP-Payload/wiki/Finite-State-Machine)
 * [ADC Functions](https://github.com/Polarization-Lab/IRSCP-Payload/wiki/ADC-functions)
@@ -28,9 +32,3 @@
 * [UARTserial functions](https://github.com/Polarization-Lab/IRSCP-Payload/wiki/UARTserial-functions)
 * [Balloon Decoder](https://github.com/Polarization-Lab/IRSCP-Payload/wiki/Balloon-Decoder)
 
-[2022 Flights](https://github.com/Polarization-Lab/IRCSP-Payload/wiki/2022-Flights)
-* [High Altitude Balloon](https://github.com/Polarization-Lab/IRCSP-Payload/wiki/High-Altitude-Balloon)
-  1. [System Overview](https://github.com/Polarization-Lab/IRCSP-Payload/wiki/System-Overview)
-  2. [Finite State Machine] 
-* [P3 Aircraft](https://github.com/Polarization-Lab/IRCSP-Payload/wiki/P3-Orion-Aircraft)
-  1. [System Overview]

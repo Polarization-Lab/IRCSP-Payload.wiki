@@ -2,7 +2,7 @@ Welcome to the IRSCP-Payload wiki!
 
 A compact long-wave infrared (LWIR) channeled spectropolarimeter (IRCSP) was developed for integration into the NASA Earth Science Technology Office (ESTO) funded Submm-Wave and LWIR Polarimeters (SWIRP) project to measure the microphysical properties of cloud ice. The IRCSP does not only measure H-V variance but produced the first known full linear Stokes measurements of upper-tropospheric cirrus clouds in the LWIR. An IRCSP approach was chosen to achieve full linear Stokes measurements in a compact housing without the need for moving components. Less than 10 cm in length, this prototype demonstrates that a LWIR channeled polarimeter concept is feasible to meet CubeSat form factor requirements. 
 
-This system has been adapted for deployment on a high-altitude balloon, and this repository contains the code required for payload operation. This page is maintained to reflect the most up to date system. See () for legacy system overviews.
+This system has been adapted for deployment on a high-altitude balloon, and this repository contains the code required for payload operation. This page is maintained to reflect the most up to date system. See [Previous Flights](https://github.com/Polarization-Lab/IRCSP-Payload/wiki/Previous-Flights) for legacy system overviews.
 
 ## System Overview
 The system runs all of the software/code on a Single Board Computer (Ts7800v2-DWMI3) with Linux/Debian9-Stretch in a controlled & regulated environment. The SBC controls and saves data returned from 4 major sources

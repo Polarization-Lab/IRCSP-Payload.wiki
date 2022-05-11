@@ -26,7 +26,6 @@
 
 [Previous Flights](https://github.com/Polarization-Lab/IRCSP-Payload/wiki/Previous-Flights)
 * [2021 High Altitude Balloon](https://github.com/Polarization-Lab/IRCSP-Payload/wiki/2021-High-Altitude-Balloon)
-   1. [System Overview](https://github.com/Polarization-Lab/IRCSP-Payload/wiki/System-Overview)
 
 [SeniorDesignApp](https://github.com/Polarization-Lab/IRSCP-Payload/wiki/Telemetry-System)
 * [Finite State Machine ](https://github.com/Polarization-Lab/IRSCP-Payload/wiki/Finite-State-Machine)

@@ -40,6 +40,7 @@ The TS-7800-V2 has a 3-axis Accelerometer, using a Freescale MM8451 chip. The de
 There are 4 major subdirectories in the IRCSP repository. Two are c++ compilable libraries that dictate the IRCSP flight program and 2 directories that contain python scripts.
 
 1. **IRCSP-Payload** - this contains the flight verified control software for the IRCSP
-2. **SeniorDesignApp** - legacy code from the 2020 senior capstone team
-3. **ImageCapture** - python scripts and modules for control of the FLIR bosons
-4. **DataManagement** - post-processing scripts 
+2. **ImageCapture** - python scripts and modules for control of the FLIR bosons
+3. **DataManagement** - post-processing scripts 
+4. **SeniorDesignApp** - legacy code from the 2020 senior capstone team
+

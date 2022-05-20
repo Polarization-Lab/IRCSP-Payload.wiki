@@ -1,6 +1,14 @@
 # Frequently Asked Questions
 
-## BME
+## Linux Basics
+Q:  How do I list the connected USB devices? <br>
+A : `root@ts7800:root# lsusb`  <br>
+<br>
+
+Q:  How do I list the connected USB and storage devices with more information? <br>
+A : `root@ts7800:root# sudo fdisk -l`  <br>
+<br>
+
 
 ## Thermistor and ADC
 

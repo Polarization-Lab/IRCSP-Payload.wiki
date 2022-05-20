@@ -3,6 +3,7 @@
 ## Linux Basics
 Q:  How do I list the connected USB devices? <br>
 A : `root@ts7800:root# lsusb`  <br>
+This will also tell you the /dev address of your devices
 <br>
 
 Q:  How do I list the connected USB and storage devices with more information? <br>

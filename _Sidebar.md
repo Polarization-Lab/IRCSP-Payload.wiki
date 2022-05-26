@@ -22,7 +22,7 @@
 * [SQL](https://github.com/Polarization-Lab/IRCSP-Payload/wiki/SQL-Database)
 
 [P3 Orion Aircraft](https://github.com/Polarization-Lab/IRCSP-Payload/wiki/P3-Orion-Aircraft)
-* [System Overview}
+* [System Overview](https://github.com/Polarization-Lab/IRCSP-Payload/wiki/P3-System-Overview)
 
 [Previous Flights](https://github.com/Polarization-Lab/IRCSP-Payload/wiki/Previous-Flights)
 * [2021 High Altitude Balloon](https://github.com/Polarization-Lab/IRCSP-Payload/wiki/2021-High-Altitude-Balloon)

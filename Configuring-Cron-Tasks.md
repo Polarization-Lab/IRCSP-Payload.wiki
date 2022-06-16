@@ -9,7 +9,7 @@ If the instrument crashes during deployment, the payload function must be restar
 
 1. open crontab (editor is set to [vim](https://vim.rtorr.com/))
 > ~$ crontab -e
-2. add entry to  initialize on reboot. Add the following line at the end of the comment block and save 
+2. type i to be able to edit and add entry to  initialize on reboot.  Add the following line at the end of the comment block and save and exit by clicking Esc and then typing :wq
 > ~$ @reboot /path/to/script/IRCSP-MAIN
 3. reboot to set changes 
 

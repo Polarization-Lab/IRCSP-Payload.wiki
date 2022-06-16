@@ -1,5 +1,5 @@
 ## System and Software Overview
-The system runs all of the software/code on a PC laptop. Both python functions are executed in the `P3_main.py` script every 30 seconds. The FLIR boson camera data is saved into h5 file and the sensor data is saved as a list which is appended to a csv file in the same folder
+The system runs all of the software/code on a PC laptop. Both python functions are executed in the `P3_main.py` script every 30 seconds. The FLIR boson camera data is saved into h5 file and the sensor data is saved as a list which is appended to a csv file in the same folder. The FPA temperatures, a timestamp, and a measurement number is also appended to this list
 
 ### 1.  IRCSP  (_USB x2_)
 `COM5` - _camera1_

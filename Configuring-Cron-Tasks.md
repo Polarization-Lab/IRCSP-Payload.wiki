@@ -12,5 +12,7 @@ If the instrument crashes during deployment, the payload function must be restar
 2. type i to be able to edit and add entry to  initialize on reboot.  Add the following line at the end of the comment block and save and exit by clicking Esc and then typing :wq
 > ~$ @reboot /path/to/script/IRCSP-MAIN
 3. reboot to set changes 
+4. check that crontask is active by running the following
+> ~$ sudo systemctl status cron.service
 
 Note that cron will run this process in the background. 

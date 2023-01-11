@@ -5,6 +5,7 @@
 * [Subsystem Behaviors](https://github.com/Polarization-Lab/IRSCP-Payload/wiki/Subsystem-Behavior)
 * [Storage](https://github.com/Polarization-Lab/IRSCP-Payload/wiki/Storage)
 * [Interface Control Package](https://github.com/Polarization-Lab/IRSCP-Payload/wiki/Interface-Control-Package)
+* [IRCSP Payload Document](https://github.com/Polarization-Lab/IRCSP-Payload/wiki/IRCSP-Payload-Document)
 
 [Single Board Computer](https://github.com/Polarization-Lab/IRSCP-Payload/wiki/Single-Board-Computer)
 * [Set Up](https://github.com/Polarization-Lab/IRSCP-Payload/wiki/SBC-Set-Up)
